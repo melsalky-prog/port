@@ -21,9 +21,14 @@
         "Turning raw operational datasets into decision-ready KPIs, interactive BI dashboards, and reliable software & ML-assisted workflows.",
       "hero.ctaProjects": "Explore Projects",
       "hero.ctaContact": "Contact for Analytics",
+      "hero.ctaCv": "Download CV (PDF)",
       "hero.panelTitle": "BI & Engineering Snapshot",
       "hero.metricMl": "ODC Machine Learning",
       "hero.metricGenAi": "ODC Gen AI Course",
+      "hero.kpiMl": "ML Grade · Orange Digital Center",
+      "hero.kpiGenAi": "Gen AI Grade · Orange Digital Center",
+      "hero.kpiMatrix": "pthreads Matrix Benchmark",
+      "hero.kpiNti": "Applied Technical Training",
 
       "about.eyebrow": "About & Services",
       "about.title": "From Raw Data to Measurable Business Decisions",
@@ -70,6 +75,7 @@
       "projects.catMobile": "Mobile Apps",
       "projects.catData": "Data & SQL",
       "projects.viewCaseStudy": "View Case Study",
+      "projects.viewRepo": "GitHub Repo",
 
       "projects.p1Title": "Payment Ledger CI Pipeline",
       "projects.p1Desc":
@@ -134,9 +140,11 @@
       "contact.submitBtn": "Send Inquiry",
 
       "drawer.overview": "Overview",
+      "drawer.problem": "Problem",
+      "drawer.execution": "Technical Execution",
       "drawer.highlights": "Key Implementation Details",
       "drawer.stack": "Technologies & Artifacts",
-      "drawer.outcome": "Outcome",
+      "drawer.outcome": "Verified Outcome",
 
       "footer.copy":
         "© 2026 Mahmoud Mamdouh Hassan · Data Analyst & Software Engineering Student (AASTMT)",
@@ -167,9 +175,14 @@
         "تحويل البيانات التشغيلية الخام إلى مؤشرات أداء دقيقة، ولوحات تحكم تفاعلية، وتدفقات عمل برمجية مدعومة بتعلم الآلة.",
       "hero.ctaProjects": "استعرض المشاريع",
       "hero.ctaContact": "تواصل لمشاريع التحليل",
+      "hero.ctaCv": "تحميل السيرة الذاتية (PDF)",
       "hero.panelTitle": "ملخص ذكاء الأعمال والهندسة",
       "hero.metricMl": "تعلّم الآلة — ODC",
       "hero.metricGenAi": "الذكاء الاصطناعي التوليدي — ODC",
+      "hero.kpiMl": "تقدير تعلم الآلة · Orange Digital Center",
+      "hero.kpiGenAi": "تقدير الذكاء الاصطناعي التوليدي · ODC",
+      "hero.kpiMatrix": "اختبار ضرب المصفوفات بـ pthreads",
+      "hero.kpiNti": "تدريب تقني تطبيقي",
 
       "about.eyebrow": "نبذة والخدمات",
       "about.title": "من البيانات الخام إلى قرارات أعمال قابلة للقياس",
@@ -216,6 +229,7 @@
       "projects.catMobile": "تطبيقات الجوال",
       "projects.catData": "البيانات وSQL",
       "projects.viewCaseStudy": "عرض دراسة الحالة",
+      "projects.viewRepo": "مستودع GitHub",
 
       "projects.p1Title": "خط تكامل مستمر لدفتر المدفوعات",
       "projects.p1Desc":
@@ -280,9 +294,11 @@
       "contact.submitBtn": "إرسال الاستفسار",
 
       "drawer.overview": "نظرة عامة",
+      "drawer.problem": "المشكلة",
+      "drawer.execution": "التنفيذ التقني",
       "drawer.highlights": "تفاصيل التنفيذ الرئيسية",
       "drawer.stack": "التقنيات والملفات",
-      "drawer.outcome": "النتيجة",
+      "drawer.outcome": "النتيجة الموثقة",
 
       "footer.copy":
         "© 2026 محمود ممدوح حسن · محلل بيانات وطالب هندسة برمجيات (AASTMT)",

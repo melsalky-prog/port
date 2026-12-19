@@ -34,6 +34,25 @@ npx serve . -l 8080
 
 Then open `http://localhost:8080` in your browser.
 
+## Asset Swap Guide (CV, Screenshots & Certificates)
+
+Replace any placeholder file in `assets/` using the exact same filename (or update the corresponding `src` in `index.html` and `scripts/interactions.js`) so all relative paths stay intact on Vercel:
+
+| Purpose | Exact Path |
+| --- | --- |
+| Resume / CV Download (Hero CTA) | `assets/Mahmoud_Mamdouh_CV.pdf` |
+| Hero BI Dashboard Visual | `assets/hero-dashboard.svg` |
+| Payment Ledger CI Pipeline | `assets/project-ledger.svg` |
+| Matrix Multiplication Benchmark | `assets/project-matrix.svg` |
+| DISCOVER EGYPT Flutter App | `assets/project-egypt.svg` |
+| Physiotherapy Dataset & Guides | `assets/project-physio.svg` |
+| Relational SQL Databases | `assets/project-sql.svg` |
+| NTI / ITIDA Certificate | `assets/cert-nti.svg` |
+| ODC Machine Learning Certificate | `assets/cert-odc-ml.svg` |
+| ODC Gen AI Certificate | `assets/cert-odc-genai.svg` |
+
+> **Note:** Until you add `assets/Mahmoud_Mamdouh_CV.pdf`, the Hero **Download CV (PDF)** button serves as a ready-to-wire slot pointing to that exact path.
+
 ## Vercel Deployment
 
 ### Option 1: Vercel Dashboard (Git Import)

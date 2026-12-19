@@ -278,8 +278,62 @@
 }
 
 .card:hover {
+  transform: translateY(-2px);
   border-color: var(--color-accent-border);
   box-shadow: var(--shadow-md);
+}
+
+/* Executive Hero KPI Strip */
+.hero-kpi-strip {
+  margin-top: var(--space-10);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.hero-kpi {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-accent);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-5);
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.hero-kpi:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--color-accent-border);
+}
+
+.hero-kpi__value {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+}
+
+.hero-kpi__label {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 960px) {
+  .hero-kpi-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-kpi-strip {
+    grid-template-columns: 1fr;
+  }
 }
 
 .card__title {
@@ -739,12 +793,34 @@ html[dir="rtl"] .drawer {
 }
 
 .drawer__list {
-  margin: 0;
+  margin: 0.5rem 0 0;
   padding-inline-start: 1.2rem;
   display: grid;
   gap: var(--space-2);
   color: var(--color-text-secondary);
   font-size: var(--text-sm);
+}
+
+.drawer__outcome-box {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-success-soft);
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.drawer__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+}
+
+.drawer__actions[hidden] {
+  display: none;
 }
 
 /* Toast Notification */
@@ -769,4 +845,43 @@ html[dir="rtl"] .drawer {
 .toast.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Print-Friendly CV & Case-Study Styling */
+@media print {
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #0f172a !important;
+  }
+
+  .site-header,
+  .filter-bar,
+  .hero__actions,
+  .pricing-callout .btn,
+  .contact-grid form,
+  .modal-backdrop,
+  .toast,
+  .skip-link {
+    display: none !important;
+  }
+
+  .section {
+    padding-block: 1.5rem !important;
+    break-inside: avoid;
+  }
+
+  .card,
+  .hero-kpi,
+  .hero-panel {
+    box-shadow: none !important;
+    border-color: #cbd5e1 !important;
+    break-inside: avoid;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.75em;
+    color: #475569;
+  }
 }

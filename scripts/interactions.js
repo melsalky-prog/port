@@ -6,32 +6,37 @@
   const CASE_STUDIES = {
     "ledger-ci": {
       image: "assets/project-ledger.svg",
+      repoUrl: "https://github.com/melsalky-prog/ledger-ci-242008535",
       stack: ["Bash", "check_ledger.sh", "generate_ledger.sh", "GitHub Actions", "ci.yml"],
       en: {
         category: "Systems & CI",
         title: "Payment Ledger CI Pipeline",
-        overview:
-          "An automated financial ledger generation and verification workflow built to catch balance mismatches and formatting regressions before code merges.",
+        problem:
+          "Manual verification of multi-batch payment ledgers is error-prone and allows debit/credit imbalances or malformed transaction rows to slip into main branches.",
+        execution:
+          "Built an automated CLI + CI validation pipeline that generates deterministic test batches and enforces strict reconciliation on every commit.",
         highlights: [
           "Implemented generate_ledger.sh to synthesize reproducible transaction batches for deterministic testing.",
           "Built check_ledger.sh to validate debit/credit parity, schema consistency, and zero-mismatch reconciliation.",
           "Configured GitHub Actions (ci.yml) to execute ledger checks automatically on every push and pull request."
         ],
         outcome:
-          "Eliminated manual ledger verification steps and guaranteed repeatable validation across CI runs."
+          "Eliminated manual ledger verification steps and guaranteed repeatable, zero-mismatch validation across CI runs."
       },
       ar: {
         category: "النظم وCI",
         title: "خط تكامل مستمر لدفتر المدفوعات",
-        overview:
-          "سير عمل مؤتمت لتوليد ومراجعة سجلات المدفوعات لاكتشاف أخطاء التوازن والتنسيق قبل دمج التعديلات.",
+        problem:
+          "المراجعة اليدوية لسجلات المدفوعات عرضة للأخطاء وقد تسمح بتمرير اختلالات بين الدائن والمدين أو صفوف غير مطابقة إلى الفرع الرئيسي.",
+        execution:
+          "بناء خط تحقق مؤتمت عبر سطر الأوامر وGitHub Actions لتوليد دفعات اختبار منضبطة وفرض المطابقة الصارمة عند كل تحديث.",
         highlights: [
           "تطوير generate_ledger.sh لتوليد دفعات معاملات قابلة لإعادة الإنتاج للاختبار المنضبط.",
           "بناء check_ledger.sh للتحقق من توازن الدائن والمدين وسلامة البنية دون أخطاء.",
           "إعداد GitHub Actions عبر ci.yml لتشغيل اختبارات المطابقة تلقائياً عند كل تحديث."
         ],
         outcome:
-          "إلغاء المراجعة اليدوية وضمان تحقق موثوق ومتكرر في كل تشغيل لخط التكامل المستمر."
+          "إلغاء المراجعة اليدوية وضمان تحقق موثوق ومتكرر دون أي فروقات في كل تشغيل لخط التكامل المستمر."
       }
     },
     "matrix-benchmark": {
@@ -40,28 +45,32 @@
       en: {
         category: "Systems & CI",
         title: "Multithreaded Matrix Multiplication Benchmark",
-        overview:
-          "A systems performance study benchmarking single-threaded versus multithreaded dense matrix multiplication at 1200x1200 scale.",
+        problem:
+          "Single-threaded dense matrix multiplication at 1200x1200 scale leaves multi-core CPU capacity idle and creates compute bottlenecks.",
+        execution:
+          "Benchmarked a sequential baseline against a POSIX-threaded row-partitioned implementation with deterministic output verification.",
         highlights: [
           "Implemented baseline sequential multiplication in matrix_seq.c with deterministic timing instrumentation.",
           "Parallelized row-block computation in matrix_pthread.c using POSIX threads (pthreads) to utilize multi-core CPUs.",
           "Verified numerical equivalence between sequential and parallel outputs across 1200x1200 runs."
         ],
         outcome:
-          "Demonstrated substantial wall-clock speedup on multi-core hardware while maintaining exact numerical accuracy."
+          "Achieved substantial wall-clock speedup on multi-core hardware while maintaining exact numerical accuracy across 1200x1200 matrices."
       },
       ar: {
         category: "النظم وCI",
         title: "اختبار أداء ضرب المصفوفات متعدد المسارات",
-        overview:
-          "دراسة أداء مقارنة بين التنفيذ أحادي المسار ومتعدد المسارات لضرب المصفوفات الكثيفة بحجم 1200x1200.",
+        problem:
+          "التنفيذ أحادي المسار لضرب المصفوفات الكثيفة بحجم 1200x1200 يترك أنوية المعالج غير مستغلة ويسبب بطئاً حسابياً.",
+        execution:
+          "مقارنة التنفيذ التسلسلي المرجعي مع تنفيذ متوازي عبر مسارات POSIX مع التحقق الدقيق من تطابق النتائج.",
         highlights: [
           "بناء التنفيذ التسلسلي المرجعي في matrix_seq.c مع قياس زمن التنفيذ بدقة.",
           "توزيع حسابات الصفوف في matrix_pthread.c باستخدام مسارات POSIX للاستفادة من تعدد الأنوية.",
           "التحقق من تطابق النتائج العددية بين النسختين التسلسلية والمتوازية."
         ],
         outcome:
-          "تحقيق تسريع ملحوظ في زمن التنفيذ على المعالجات متعددة الأنوية مع الحفاظ على الدقة الحسابية."
+          "تحقيق تسريع ملحوظ في زمن التنفيذ على المعالجات متعددة الأنوية مع الحفاظ على الدقة الحسابية الكاملة لمصفوفات 1200x1200."
       }
     },
     "discover-egypt": {
@@ -70,28 +79,32 @@
       en: {
         category: "Mobile Apps",
         title: "DISCOVER EGYPT Flutter App",
-        overview:
-          "A cross-platform Flutter travel companion highlighting landmarks and experiences across Cairo, Luxor, Aswan, and the Red Sea.",
+        problem:
+          "Travelers exploring Egypt often face fragmented destination listings without unified search, filtering, sorting, and map navigation.",
+        execution:
+          "Engineered a cross-platform Flutter/Dart application organizing top Egyptian destinations with fast discovery and map routing.",
         highlights: [
           "Structured destination catalogs covering Cairo, Luxor, Aswan, and Red Sea attractions.",
           "Built real-time search, category filtering, and multi-criteria sorting for fast discovery.",
           "Integrated interactive map navigation flows to guide travelers between curated points of interest."
         ],
         outcome:
-          "Delivered a responsive, user-friendly mobile experience unifying Egyptian heritage and coastal destinations."
+          "Delivered a responsive, user-friendly mobile experience unifying Cairo, Luxor, Aswan, and Red Sea destinations."
       },
       ar: {
         category: "تطبيقات الجوال",
         title: "تطبيق DISCOVER EGYPT بـ Flutter",
-        overview:
-          "تطبيق جوال متعدد المنصات بـ Flutter لاستكشاف المعالم السياحية في القاهرة والأقصر وأسوان والبحر الأحمر.",
+        problem:
+          "يواجه المسافرون تشتتاً في قوائم الوجهات السياحية في مصر دون أدوات موحدة للبحث والتصفية والفرز والملاحة.",
+        execution:
+          "تطوير تطبيق Flutter/Dart متعدد المنصات ينظم أبرز الوجهات المصرية مع استكشاف سريع وملاحة تفاعلية.",
         highlights: [
           "تنظيم قوائم الوجهات السياحية في القاهرة والأقصر وأسوان والبحر الأحمر.",
           "تطوير البحث الفوري والتصفية والفرز لتسهيل الوصول إلى الأماكن المناسبة.",
           "دمج الملاحة عبر الخريطة لتوجيه المستخدمين بين المعالم المختارة."
         ],
         outcome:
-          "تقديم تجربة استخدام سريعة وسلسة تجمع أبرز الوجهات التاريخية والسياحية في مصر."
+          "تقديم تجربة استخدام سريعة وسلسة تجمع وجهات القاهرة والأقصر وأسوان والبحر الأحمر."
       }
     },
     "physio-dataset": {
@@ -100,28 +113,32 @@
       en: {
         category: "Data & SQL",
         title: "Physiotherapy Rehabilitation Dataset & Guides",
-        overview:
-          "A curated open-source physiotherapy dataset and structured exercise guide framework published for Kaggle and GitHub communities.",
+        problem:
+          "Open-source physiotherapy exercise resources often lack standardized progression phases and analysis-ready metadata for ML and clinical analytics.",
+        execution:
+          "Curated, cleaned, and documented a structured dataset for Kaggle and GitHub paired with progressive Start–Peak–Return guides.",
         highlights: [
           "Cleaned, standardized, and documented rehabilitation exercise records for analytical and ML readiness.",
           "Authored structured Start–Peak–Return progression guides defining baseline, load, and recovery stages.",
           "Packaged reproducible metadata and schema documentation for community reuse."
         ],
         outcome:
-          "Provided a clean, analysis-ready health & rehabilitation resource bridging clinical structure and data science."
+          "Delivered a clean, analysis-ready rehabilitation dataset and structured Start–Peak–Return guide set for Kaggle and GitHub users."
       },
       ar: {
         category: "البيانات وSQL",
         title: "مجموعة بيانات وأدلة العلاج الطبيعي",
-        overview:
-          "مجموعة بيانات منظمة ومفتوحة المصدر للعلاج الطبيعي مقترنة بأدلة تمارين مرحلية منشورة على Kaggle وGitHub.",
+        problem:
+          "تفتقر مصادر تمارين العلاج الطبيعي مفتوحة المصدر غالباً إلى مراحل تدرج موحدة وبيانات وصفية جاهزة للتحليل وتعلم الآلة.",
+        execution:
+          "تنظيم وتنظيف وتوثيق مجموعة بيانات مهيكلة لـ Kaggle وGitHub مقترنة بأدلة تدرج وفق مراحل Start–Peak–Return.",
         highlights: [
           "تنظيف وتوحيد وتوثيق بيانات تمارين التأهيل لتكون جاهزة للتحليل وتعلم الآلة.",
           "إعداد أدلة التدرج وفق مراحل Start–Peak–Return لتوضيح البداية والذروة والعودة.",
           "توفير توصيف واضح للبنية والبيانات الوصفية لتسهيل إعادة الاستخدام."
         ],
         outcome:
-          "توفير مصدر بيانات نظيف ومنظم يجمع بين التدرج العلاجي وجاهزية التحليل."
+          "توفير مصدر بيانات نظيف ومنظم وأدلة Start–Peak–Return جاهزة للاستخدام التحليلي على Kaggle وGitHub."
       }
     },
     "relational-sql": {
@@ -130,28 +147,32 @@
       en: {
         category: "Data & SQL",
         title: "Relational SQL Databases",
-        overview:
-          "Normalized relational database implementations for RestaurantDB and a Hotel Management System designed for integrity and analytical reporting.",
+        problem:
+          "Hospitality operations generate disconnected order, guest, and booking records that fail reporting accuracy without normalized relational constraints.",
+        execution:
+          "Designed normalized schemas for RestaurantDB and a Hotel Management System with strict foreign keys and multi-table INNER JOIN queries.",
         highlights: [
           "Modeled entities, primary keys, and foreign key relationships across customers, orders, menu items, rooms, and bookings.",
           "Enforced referential integrity constraints to prevent orphaned transactions and duplicate records.",
           "Wrote multi-table INNER JOIN queries to surface revenue, occupancy, and order fulfillment metrics."
         ],
         outcome:
-          "Established clean relational foundations capable of powering BI dashboards and operational reporting."
+          "Established clean, integrity-enforced SQL foundations ready to power BI dashboards and operational reporting."
       },
       ar: {
         category: "البيانات وSQL",
         title: "قواعد بيانات SQL العلائقية",
-        overview:
-          "تصميم وتنفيذ قواعد بيانات علائقية لنظامي RestaurantDB وإدارة الفنادق لضمان سلامة البيانات ودعم التقارير التحليلية.",
+        problem:
+          "تنتج عمليات المطاعم والفنادق سجلات متفرقة للطلبات والحجوزات تفتقر إلى دقة التقارير دون قيود علائقية منظمة.",
+        execution:
+          "تصميم مخططات معيارية لنظامي RestaurantDB وإدارة الفنادق بمفاتيح أجنبية صارمة واستعلامات INNER JOIN متعددة الجداول.",
         highlights: [
           "نمذجة الجداول والمفاتيح الأساسية والأجنبية للعملاء والطلبات والغرف والحجوزات.",
           "تطبيق قيود التكامل المرجعي لمنع السجلات اليتيمة وتضارب البيانات.",
           "كتابة استعلامات INNER JOIN متعددة الجداول لاستخراج مؤشرات الإيرادات والإشغال."
         ],
         outcome:
-          "بناء أساس بيانات علائقي منظم يدعم تقارير ذكاء الأعمال والتحليل التشغيلي."
+          "بناء أساس قواعد بيانات SQL منظم يضمن سلامة البيانات ويدعم لوحات ذكاء الأعمال."
       }
     }
   };
@@ -212,10 +233,13 @@
     const drawerCategory = document.getElementById("drawer-category");
     const drawerTitle = document.getElementById("drawer-title");
     const drawerImage = document.getElementById("drawer-image");
-    const drawerOverview = document.getElementById("drawer-overview");
+    const drawerProblem = document.getElementById("drawer-problem");
+    const drawerExecution = document.getElementById("drawer-execution");
     const drawerHighlights = document.getElementById("drawer-highlights");
     const drawerStack = document.getElementById("drawer-stack");
     const drawerOutcome = document.getElementById("drawer-outcome");
+    const drawerActions = document.getElementById("drawer-actions");
+    const drawerRepoLink = document.getElementById("drawer-repo-link");
 
     let activeProjectId = null;
     let lastFocusedEl = null;
@@ -230,7 +254,8 @@
       drawerTitle.textContent = localized.title;
       drawerImage.src = data.image;
       drawerImage.alt = localized.title;
-      drawerOverview.textContent = localized.overview;
+      if (drawerProblem) drawerProblem.textContent = localized.problem;
+      if (drawerExecution) drawerExecution.textContent = localized.execution;
       drawerOutcome.textContent = localized.outcome;
 
       drawerHighlights.innerHTML = "";
@@ -247,6 +272,15 @@
         span.textContent = tech;
         drawerStack.appendChild(span);
       });
+
+      if (drawerActions && drawerRepoLink) {
+        if (data.repoUrl) {
+          drawerRepoLink.href = data.repoUrl;
+          drawerActions.hidden = false;
+        } else {
+          drawerActions.hidden = true;
+        }
+      }
     }
 
     function openDrawer(projectId, triggerEl) {
