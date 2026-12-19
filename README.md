@@ -7,6 +7,7 @@ Production-ready, bilingual (English / Arabic RTL) portfolio web application for
 ```text
 .
 ├── index.html
+├── vercel.json
 ├── README.md
 ├── styles/
 │   ├── tokens.css        # Light-mode design tokens (#0EA5E9 accent, #0F172A slate)
@@ -32,6 +33,24 @@ npx serve . -l 8080
 ```
 
 Then open `http://localhost:8080` in your browser.
+
+## Vercel Deployment
+
+### Option 1: Vercel Dashboard (Git Import)
+
+1. Go to [vercel.com/new](https://vercel.com/new) and import `melsalky-prog/port`.
+2. Configure the project settings:
+   - **Production Branch**: `main`
+   - **Framework Preset**: Other
+   - **Build Command**: *(leave empty)*
+   - **Output Directory**: `.`
+3. Click **Deploy**. `vercel.json` automatically applies `cleanUrls`, security headers (`X-Content-Type-Options`, `Referrer-Policy`), and long-lived caching for `/assets/*`.
+
+### Option 2: Vercel CLI
+
+```bash
+npx vercel --prod
+```
 
 ## GitHub Pages Deployment
 
