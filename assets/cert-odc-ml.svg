@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none">
+  <rect width="480" height="280" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="448" height="248" rx="12" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="32" y="32" width="416" height="44" rx="8" fill="#0F172A"/>
+  <text x="50" y="59" fill="#38BDF8" font-family="monospace" font-size="13" font-weight="700">ORANGE DIGITAL CENTER — OCT 2026</text>
+  <text x="32" y="112" fill="#0F172A" font-family="sans-serif" font-size="18" font-weight="800">Introduction to Machine Learning</text>
+  <text x="32" y="140" fill="#475569" font-family="sans-serif" font-size="13">35 Hours Intensive Track</text>
+  <rect x="32" y="176" width="144" height="36" rx="18" fill="#D1FAE5" stroke="#6EE7B7"/>
+  <text x="52" y="199" fill="#047857" font-family="monospace" font-size="13" font-weight="700">Score: 98.90%</text>
+</svg>

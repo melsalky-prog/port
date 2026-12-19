@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#E0F2FE"/>
+  <rect x="60" y="36" width="520" height="288" rx="18" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <rect x="84" y="60" width="220" height="36" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="100" y="83" fill="#64748B" font-family="sans-serif" font-size="13">Search Cairo, Luxor, Aswan...</text>
+  <rect x="316" y="60" width="76" height="36" rx="10" fill="#0EA5E9"/>
+  <text x="334" y="83" fill="#082F49" font-family="sans-serif" font-size="13" font-weight="700">Filter</text>
+  <rect x="402" y="60" width="76" height="36" rx="10" fill="#0F172A"/>
+  <text x="424" y="83" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="700">Sort</text>
+  <rect x="488" y="60" width="68" height="36" rx="10" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="506" y="83" fill="#0369A1" font-family="sans-serif" font-size="13" font-weight="700">Map</text>
+  <rect x="84" y="118" width="110" height="176" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="102" y="150" fill="#0F172A" font-family="sans-serif" font-size="15" font-weight="800">Cairo</text>
+  <text x="102" y="172" fill="#0369A1" font-family="monospace" font-size="11">Pyramids &amp; GEM</text>
+  <rect x="206" y="118" width="110" height="176" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="224" y="150" fill="#0F172A" font-family="sans-serif" font-size="15" font-weight="800">Luxor</text>
+  <text x="224" y="172" fill="#0369A1" font-family="monospace" font-size="11">Karnak Temple</text>
+  <rect x="328" y="118" width="110" height="176" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="346" y="150" fill="#0F172A" font-family="sans-serif" font-size="15" font-weight="800">Aswan</text>
+  <text x="346" y="172" fill="#0369A1" font-family="monospace" font-size="11">Philae &amp; Nile</text>
+  <rect x="450" y="118" width="106" height="176" rx="12" fill="#0F172A"/>
+  <text x="466" y="150" fill="#38BDF8" font-family="sans-serif" font-size="15" font-weight="800">Red Sea</text>
+  <text x="466" y="172" fill="#E2E8F0" font-family="monospace" font-size="11">Diving &amp; Map</text>
+</svg>

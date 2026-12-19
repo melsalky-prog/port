@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Mahmoud Mamdouh Hassan — Data Analyst & Software Engineering Student at AASTMT, Giza, Egypt. Specializing in SQL, Power BI, Python, Excel, Systems Engineering, and Applied AI/ML."
+  />
+  <title>Mahmoud Mamdouh Hassan — Data Analyst &amp; Software Engineering Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/layout.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#hero" aria-label="Mahmoud Mamdouh Hassan">
+        <span class="brand__mark" aria-hidden="true">MM</span>
+        <span data-i18n="brand.shortName">Mahmoud Mamdouh</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list" id="primary-nav">
+          <li><a class="site-nav__link" href="#about" data-i18n="nav.about">About</a></li>
+          <li><a class="site-nav__link" href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a class="site-nav__link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a class="site-nav__link" href="#certifications" data-i18n="nav.certifications">Certifications</a></li>
+          <li><a class="site-nav__link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language to Arabic"
+        >
+          <span class="lang-toggle__pill" id="lang-label">AR</span>
+          <span data-i18n="nav.langText">العربية</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero__status">
+            <span class="hero__status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.status">Open to Work &amp; Freelance · Giza, Egypt</span>
+          </div>
+
+          <h1 class="hero__title" data-i18n="hero.name">Mahmoud Mamdouh Hassan</h1>
+          <p class="hero__headline" data-i18n="hero.headline">
+            Data Analyst | Software Engineering Student (AASTMT)
+          </p>
+          <p class="hero__summary" data-i18n="hero.summary">
+            Turning raw operational datasets into decision-ready KPIs, interactive BI dashboards, and reliable software &amp; ML-assisted workflows.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects" data-i18n="hero.ctaProjects">Explore Projects</a>
+            <a class="btn btn--secondary" href="#contact" data-i18n="hero.ctaContact">Contact for Analytics</a>
+          </div>
+
+          <div class="stack-badges" aria-label="Core analytics stack">
+            <span class="stack-badge">SQL</span>
+            <span class="stack-badge">Power BI</span>
+            <span class="stack-badge">Python</span>
+            <span class="stack-badge">Excel</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Analytics snapshot">
+          <div class="hero-panel__top">
+            <span class="hero-panel__title" data-i18n="hero.panelTitle">BI &amp; Engineering Snapshot</span>
+            <span class="hero-panel__tag">AASTMT · Giza</span>
+          </div>
+          <img
+            src="assets/hero-dashboard.svg"
+            alt="Analytics KPI trend chart showing growth across operational cohorts"
+            width="520"
+            height="230"
+          />
+          <div class="hero-panel__metrics">
+            <div class="metric-box">
+              <span class="metric-box__value">98.90%</span>
+              <span class="metric-box__label" data-i18n="hero.metricMl">ODC Machine Learning</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-box__value">93.1%</span>
+              <span class="metric-box__label" data-i18n="hero.metricGenAi">ODC Gen AI Course</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. About & Services Section -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow" data-i18n="about.eyebrow">About &amp; Services</span>
+          <h2 class="section__title" data-i18n="about.title">
+            From Raw Data to Measurable Business Decisions
+          </h2>
+          <p class="section__subtitle" data-i18n="about.subtitle">
+            Software Engineering student at the Arab Academy for Science, Technology &amp; Maritime Transport (AASTMT) combining analytical rigor with systems engineering.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3 class="card__title" data-i18n="about.profileTitle">Analytical Engineering Approach</h3>
+            <p class="card__text" data-i18n="about.profileBody1">
+              I bridge data analysis and software engineering—cleaning messy datasets, modeling relational schemas, and building automated pipelines that turn operational numbers into clear KPIs and interactive dashboards.
+            </p>
+            <p class="card__text" style="margin-top: 0.9rem;" data-i18n="about.profileBody2">
+              Alongside BI reporting, I build reproducible CLI validation pipelines, high-performance C systems benchmarks, cross-platform Flutter apps, and ML-assisted workflows using regression, classification, clustering, and RAG.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title" data-i18n="services.title">Freelance &amp; Consulting Services</h3>
+            <p class="card__text" data-i18n="services.subtitle">
+              Available for full-time opportunities, internships, and scoped freelance engagements.
+            </p>
+
+            <ul class="service-list">
+              <li class="service-item">
+                <span class="service-item__icon" aria-hidden="true">01</span>
+                <div>
+                  <h4 class="service-item__title" data-i18n="services.s1Title">Data Analysis</h4>
+                  <p class="service-item__desc" data-i18n="services.s1Desc">
+                    Exploratory data analysis (EDA), SQL querying, Excel modeling, and KPI definition.
+                  </p>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-item__icon" aria-hidden="true">02</span>
+                <div>
+                  <h4 class="service-item__title" data-i18n="services.s2Title">Business Intelligence</h4>
+                  <p class="service-item__desc" data-i18n="services.s2Desc">
+                    Interactive Power BI dashboards, star-schema data models, and executive reporting.
+                  </p>
+                </div>
+              </li>
+              <li class="service-item">
+                <span class="service-item__icon" aria-hidden="true">03</span>
+                <div>
+                  <h4 class="service-item__title" data-i18n="services.s3Title">Data Visualization</h4>
+                  <p class="service-item__desc" data-i18n="services.s3Desc">
+                    Clear visual storytelling, cohort &amp; trend charts, and stakeholder-ready views.
+                  </p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="pricing-callout">
+              <p class="pricing-callout__text" data-i18n="services.pricing">
+                Open to Work &amp; Freelance — Contact for pricing
+              </p>
+              <a class="btn btn--primary btn--sm" href="#contact" data-i18n="services.cta">Request Quote</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Matrix Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow" data-i18n="skills.eyebrow">Skills Matrix</span>
+          <h2 class="section__title" data-i18n="skills.title">Technical Stack Across Data, Systems &amp; AI</h2>
+          <p class="section__subtitle" data-i18n="skills.subtitle">
+            Structured capabilities spanning analytics, low-level systems development, and applied machine learning.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="skill-card__header">
+              <h3 class="card__title" data-i18n="skills.analyticsTitle">Data Analytics</h3>
+              <span class="skill-card__code">BI / EDA</span>
+            </div>
+            <ul class="chip-list">
+              <li class="chip">SQL</li>
+              <li class="chip">Power BI</li>
+              <li class="chip">Excel</li>
+              <li class="chip">EDA</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="skill-card__header">
+              <h3 class="card__title" data-i18n="skills.systemsTitle">Systems &amp; Dev</h3>
+              <span class="skill-card__code">ENG / CI</span>
+            </div>
+            <ul class="chip-list">
+              <li class="chip">Python</li>
+              <li class="chip">C</li>
+              <li class="chip">C++</li>
+              <li class="chip">Java</li>
+              <li class="chip">Flutter / Dart</li>
+              <li class="chip">Bash</li>
+              <li class="chip">Git / GitHub Actions</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="skill-card__header">
+              <h3 class="card__title" data-i18n="skills.aiTitle">AI &amp; Machine Learning</h3>
+              <span class="skill-card__code">ML / LLM</span>
+            </div>
+            <ul class="chip-list">
+              <li class="chip">Regression</li>
+              <li class="chip">Classification</li>
+              <li class="chip">Clustering</li>
+              <li class="chip">LLMs</li>
+              <li class="chip">RAG</li>
+              <li class="chip">Prompt Engineering</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow" data-i18n="projects.eyebrow">Selected Work</span>
+          <h2 class="section__title" data-i18n="projects.title">Projects &amp; Case Studies</h2>
+          <p class="section__subtitle" data-i18n="projects.subtitle">
+            Filter by discipline and open any project for architecture details, implementation notes, and outcomes.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="projects.filterAll">All</button>
+          <button type="button" class="filter-btn" data-filter="data" data-i18n="projects.filterData">Data &amp; SQL</button>
+          <button type="button" class="filter-btn" data-filter="systems" data-i18n="projects.filterSystems">Systems &amp; CI</button>
+          <button type="button" class="filter-btn" data-filter="mobile" data-i18n="projects.filterMobile">Mobile Apps</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card" data-category="systems">
+            <div class="project-card__media">
+              <img
+                src="assets/project-ledger.svg"
+                alt="Payment Ledger CI Pipeline architecture diagram"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__category" data-i18n="projects.catSystems">Systems &amp; CI</span>
+              </div>
+              <h3 class="project-card__title" data-i18n="projects.p1Title">Payment Ledger CI Pipeline</h3>
+              <p class="project-card__desc" data-i18n="projects.p1Desc">
+                Automated ledger generation and reconciliation pipeline powered by Bash scripts and GitHub Actions continuous integration.
+              </p>
+              <div class="chip-list" style="margin-bottom: 1rem;">
+                <span class="chip">check_ledger.sh</span>
+                <span class="chip">generate_ledger.sh</span>
+                <span class="chip">ci.yml</span>
+              </div>
+              <div class="project-card__footer">
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-project-id="ledger-ci"
+                  data-i18n="projects.viewCaseStudy"
+                >
+                  View Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card" data-category="systems">
+            <div class="project-card__media">
+              <img
+                src="assets/project-matrix.svg"
+                alt="Multithreaded Matrix Multiplication Benchmark comparison chart"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__category" data-i18n="projects.catSystems">Systems &amp; CI</span>
+              </div>
+              <h3 class="project-card__title" data-i18n="projects.p2Title">Multithreaded Matrix Multiplication Benchmark</h3>
+              <p class="project-card__desc" data-i18n="projects.p2Desc">
+                Performance comparison between sequential C execution and POSIX threads across 1200x1200 dense matrices.
+              </p>
+              <div class="chip-list" style="margin-bottom: 1rem;">
+                <span class="chip">matrix_seq.c</span>
+                <span class="chip">matrix_pthread.c</span>
+                <span class="chip">1200x1200</span>
+              </div>
+              <div class="project-card__footer">
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-project-id="matrix-benchmark"
+                  data-i18n="projects.viewCaseStudy"
+                >
+                  View Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card" data-category="mobile">
+            <div class="project-card__media">
+              <img
+                src="assets/project-egypt.svg"
+                alt="DISCOVER EGYPT Flutter App screen layout"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__category" data-i18n="projects.catMobile">Mobile Apps</span>
+              </div>
+              <h3 class="project-card__title" data-i18n="projects.p3Title">DISCOVER EGYPT Flutter App</h3>
+              <p class="project-card__desc" data-i18n="projects.p3Desc">
+                Cross-platform tourism guide covering Cairo, Luxor, Aswan, and the Red Sea with search, filtering, sorting, and map navigation.
+              </p>
+              <div class="chip-list" style="margin-bottom: 1rem;">
+                <span class="chip">Flutter / Dart</span>
+                <span class="chip">Search &amp; Sort</span>
+                <span class="chip">Map Navigation</span>
+              </div>
+              <div class="project-card__footer">
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-project-id="discover-egypt"
+                  data-i18n="projects.viewCaseStudy"
+                >
+                  View Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card project-card" data-category="data">
+            <div class="project-card__media">
+              <img
+                src="assets/project-physio.svg"
+                alt="Physiotherapy Rehabilitation Dataset phases diagram"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__category" data-i18n="projects.catData">Data &amp; SQL</span>
+              </div>
+              <h3 class="project-card__title" data-i18n="projects.p4Title">Physiotherapy Rehabilitation Dataset &amp; Guides</h3>
+              <p class="project-card__desc" data-i18n="projects.p4Desc">
+                Structured Kaggle &amp; GitHub dataset curation paired with progressive Start–Peak–Return rehabilitation guides.
+              </p>
+              <div class="chip-list" style="margin-bottom: 1rem;">
+                <span class="chip">Kaggle / GitHub</span>
+                <span class="chip">Start–Peak–Return</span>
+                <span class="chip">EDA</span>
+              </div>
+              <div class="project-card__footer">
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-project-id="physio-dataset"
+                  data-i18n="projects.viewCaseStudy"
+                >
+                  View Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="card project-card" data-category="data">
+            <div class="project-card__media">
+              <img
+                src="assets/project-sql.svg"
+                alt="Relational SQL schema diagram for RestaurantDB and Hotel Management System"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__category" data-i18n="projects.catData">Data &amp; SQL</span>
+              </div>
+              <h3 class="project-card__title" data-i18n="projects.p5Title">Relational SQL Databases</h3>
+              <p class="project-card__desc" data-i18n="projects.p5Desc">
+                Normalized RestaurantDB and Hotel Management System schemas enforcing foreign key constraints and multi-table INNER JOIN reporting.
+              </p>
+              <div class="chip-list" style="margin-bottom: 1rem;">
+                <span class="chip">RestaurantDB</span>
+                <span class="chip">Foreign Keys</span>
+                <span class="chip">INNER JOIN</span>
+              </div>
+              <div class="project-card__footer">
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-project-id="relational-sql"
+                  data-i18n="projects.viewCaseStudy"
+                >
+                  View Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Training & Certifications Section -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow" data-i18n="certs.eyebrow">Credentials</span>
+          <h2 class="section__title" data-i18n="certs.title">Training &amp; Certifications</h2>
+          <p class="section__subtitle" data-i18n="certs.subtitle">
+            Verified technical programs in machine learning, generative AI, and applied software engineering.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card cert-card">
+            <div class="cert-card__preview">
+              <img src="assets/cert-nti.svg" alt="NTI and ITIDA Training certificate preview" loading="lazy" width="480" height="280" />
+            </div>
+            <span class="cert-card__issuer">NTI / ITIDA</span>
+            <h3 class="card__title" data-i18n="certs.c1Title">NTI / ITIDA Training</h3>
+            <p class="card__text" data-i18n="certs.c1Desc">
+              Intensive industry-aligned training program supported by the National Telecommunication Institute and ITIDA.
+            </p>
+            <p class="cert-card__meta" data-i18n="certs.c1Meta">Applied Technical Track</p>
+          </article>
+
+          <article class="card cert-card">
+            <div class="cert-card__preview">
+              <img src="assets/cert-odc-ml.svg" alt="Orange Digital Center Machine Learning certificate preview" loading="lazy" width="480" height="280" />
+            </div>
+            <span class="cert-card__issuer">Orange Digital Center</span>
+            <h3 class="card__title" data-i18n="certs.c2Title">Introduction to Machine Learning</h3>
+            <p class="card__text" data-i18n="certs.c2Desc">
+              Supervised and unsupervised learning fundamentals covering regression, classification, clustering, and evaluation metrics.
+            </p>
+            <span class="cert-card__score">98.90%</span>
+            <p class="cert-card__meta" data-i18n="certs.c2Meta">35 hours · Oct 2026</p>
+          </article>
+
+          <article class="card cert-card">
+            <div class="cert-card__preview">
+              <img src="assets/cert-odc-genai.svg" alt="Orange Digital Center Gen AI Course certificate preview" loading="lazy" width="480" height="280" />
+            </div>
+            <span class="cert-card__issuer">Orange Digital Center</span>
+            <h3 class="card__title" data-i18n="certs.c3Title">Gen AI Course</h3>
+            <p class="card__text" data-i18n="certs.c3Desc">
+              Practical generative AI workflows covering Large Language Models, Retrieval-Augmented Generation (RAG), and prompt engineering.
+            </p>
+            <span class="cert-card__score">93.1%</span>
+            <p class="cert-card__meta" data-i18n="certs.c3Meta">25 hours · Sep–Oct 2026</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow" data-i18n="contact.eyebrow">Get In Touch</span>
+          <h2 class="section__title" data-i18n="contact.title">Let’s Work Together</h2>
+          <p class="section__subtitle" data-i18n="contact.subtitle">
+            Reach out directly for Data Analysis, Business Intelligence, or Software Engineering opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card">
+            <h3 class="card__title" data-i18n="contact.directTitle">Direct Channels</h3>
+            <p class="card__text" data-i18n="contact.directDesc">
+              Based in Giza, Egypt (AASTMT). Available for remote and on-site collaboration.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div>
+                  <span class="contact-item__label" data-i18n="contact.phoneLabel">Phone</span>
+                  <a class="contact-item__value" href="tel:+201007601766" dir="ltr">01007601766</a>
+                </div>
+                <a class="btn btn--secondary btn--sm" href="tel:+201007601766" data-i18n="contact.callBtn">Call Now</a>
+              </div>
+
+              <div class="contact-item">
+                <div>
+                  <span class="contact-item__label" data-i18n="contact.emailLabel">Email</span>
+                  <a class="contact-item__value" href="mailto:melsalky@gmail.com" dir="ltr">melsalky@gmail.com</a>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  id="copy-email-btn"
+                  data-email="melsalky@gmail.com"
+                  data-i18n="contact.copyEmailBtn"
+                >
+                  Copy Email
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <div>
+                  <span class="contact-item__label">LinkedIn</span>
+                  <a
+                    class="contact-item__value"
+                    href="https://www.linkedin.com/in/mahmoud-mamdou7"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    dir="ltr"
+                  >
+                    linkedin.com/in/mahmoud-mamdou7
+                  </a>
+                </div>
+                <a
+                  class="btn btn--primary btn--sm"
+                  href="https://www.linkedin.com/in/mahmoud-mamdou7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="contact.linkedinBtn"
+                >
+                  Open Profile
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="card" id="contact-form" novalidate>
+            <h3 class="card__title" data-i18n="contact.formTitle">Send a Message</h3>
+            <p class="card__text" style="margin-bottom: 1.25rem;" data-i18n="contact.formDesc">
+              Fill out the form below to compose an inquiry with instant validation.
+            </p>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="contact-name" data-i18n="contact.nameLabel">Full Name</label>
+                <input
+                  class="form-input"
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  required
+                  autocomplete="name"
+                  placeholder="Youssef Ahmed"
+                  data-i18n-placeholder="contact.namePlaceholder"
+                />
+                <span class="form-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-email" data-i18n="contact.emailInputLabel">Email Address</label>
+                <input
+                  class="form-input"
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                  placeholder="name@company.com"
+                  data-i18n-placeholder="contact.emailPlaceholder"
+                />
+                <span class="form-error" id="error-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-scope" data-i18n="contact.scopeLabel">Project / Inquiry Type</label>
+                <select class="form-input" id="contact-scope" name="scope">
+                  <option value="Data Analysis" data-i18n="contact.scopeData">Data Analysis</option>
+                  <option value="Business Intelligence" data-i18n="contact.scopeBi">Business Intelligence / Power BI</option>
+                  <option value="Data Visualization" data-i18n="contact.scopeViz">Data Visualization</option>
+                  <option value="Software / ML" data-i18n="contact.scopeDev">Software Engineering / ML</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-message" data-i18n="contact.messageLabel">Message</label>
+                <textarea
+                  class="form-textarea"
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="Tell me about your dataset, dashboard goals, or timeline..."
+                  data-i18n-placeholder="contact.messagePlaceholder"
+                ></textarea>
+                <span class="form-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary" data-i18n="contact.submitBtn">Send Inquiry</button>
+            </div>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p style="margin: 0;" data-i18n="footer.copy">
+        © 2026 Mahmoud Mamdouh Hassan · Data Analyst &amp; Software Engineering Student (AASTMT)
+      </p>
+      <div class="site-footer__links">
+        <a href="tel:+201007601766" dir="ltr">01007601766</a>
+        <a href="mailto:melsalky@gmail.com" dir="ltr">melsalky@gmail.com</a>
+        <a href="https://www.linkedin.com/in/mahmoud-mamdou7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Drawer -->
+  <div
+    class="modal-backdrop"
+    id="case-study-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    aria-hidden="true"
+  >
+    <div class="drawer">
+      <div class="drawer__header">
+        <div>
+          <span class="project-card__category" id="drawer-category"></span>
+          <h3 class="card__title" id="drawer-title" style="margin-top: 0.25rem;"></h3>
+        </div>
+        <button
+          type="button"
+          class="drawer__close"
+          id="drawer-close"
+          aria-label="Close case study"
+        >
+          ×
+        </button>
+      </div>
+
+      <img id="drawer-image" src="assets/project-ledger.svg" alt="" style="border-radius: 0.625rem; border: 1px solid var(--color-border);" />
+
+      <div>
+        <h4 class="drawer__section-title" data-i18n="drawer.overview">Overview</h4>
+        <p class="card__text" id="drawer-overview"></p>
+      </div>
+
+      <div>
+        <h4 class="drawer__section-title" data-i18n="drawer.highlights">Key Implementation Details</h4>
+        <ul class="drawer__list" id="drawer-highlights"></ul>
+      </div>
+
+      <div>
+        <h4 class="drawer__section-title" data-i18n="drawer.stack">Technologies &amp; Artifacts</h4>
+        <div class="chip-list" id="drawer-stack"></div>
+      </div>
+
+      <div>
+        <h4 class="drawer__section-title" data-i18n="drawer.outcome">Outcome</h4>
+        <p class="card__text" id="drawer-outcome"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="scripts/i18n.js"></script>
+  <script src="scripts/filters.js"></script>
+  <script src="scripts/interactions.js"></script>
+</body>
+</html>

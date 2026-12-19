@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#F8FAFC"/>
+  <rect x="44" y="38" width="552" height="284" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="72" y="76" fill="#0F172A" font-family="sans-serif" font-size="18" font-weight="800">Relational SQL Schema — RestaurantDB &amp; Hotel System</text>
+  <rect x="72" y="112" width="144" height="150" rx="10" fill="#F8FAFC" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="72" y="112" width="144" height="32" rx="8" fill="#0F172A"/>
+  <text x="88" y="133" fill="#38BDF8" font-family="monospace" font-size="12" font-weight="700">Customers</text>
+  <text x="88" y="168" fill="#0F172A" font-family="monospace" font-size="12">PK customer_id</text>
+  <text x="88" y="192" fill="#475569" font-family="monospace" font-size="12">full_name</text>
+  <text x="88" y="216" fill="#475569" font-family="monospace" font-size="12">phone</text>
+  <path d="M216 164H248" stroke="#0EA5E9" stroke-width="2.5"/>
+  <rect x="248" y="112" width="144" height="150" rx="10" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="248" y="112" width="144" height="32" rx="8" fill="#0369A1"/>
+  <text x="264" y="133" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="700">Orders / Bookings</text>
+  <text x="264" y="168" fill="#0F172A" font-family="monospace" font-size="12">PK order_id</text>
+  <text x="264" y="192" fill="#0369A1" font-family="monospace" font-size="12">FK customer_id</text>
+  <text x="264" y="216" fill="#0369A1" font-family="monospace" font-size="12">FK item_room_id</text>
+  <path d="M392 212H424" stroke="#0EA5E9" stroke-width="2.5"/>
+  <rect x="424" y="112" width="144" height="150" rx="10" fill="#F8FAFC" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="424" y="112" width="144" height="32" rx="8" fill="#0F172A"/>
+  <text x="440" y="133" fill="#38BDF8" font-family="monospace" font-size="12" font-weight="700">Menu / Rooms</text>
+  <text x="440" y="168" fill="#0F172A" font-family="monospace" font-size="12">PK item_room_id</text>
+  <text x="440" y="192" fill="#475569" font-family="monospace" font-size="12">category</text>
+  <text x="440" y="216" fill="#475569" font-family="monospace" font-size="12">unit_price</text>
+  <text x="72" y="294" fill="#0369A1" font-family="monospace" font-size="12" font-weight="700">INNER JOIN + Foreign Key Referential Integrity</text>
+</svg>

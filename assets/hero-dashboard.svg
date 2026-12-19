@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230" fill="none">
+  <rect width="520" height="230" rx="12" fill="#F8FAFC"/>
+  <path d="M24 190H496" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M24 145H496" stroke="#E2E8F0" stroke-dasharray="4 4"/>
+  <path d="M24 100H496" stroke="#E2E8F0" stroke-dasharray="4 4"/>
+  <path d="M24 55H496" stroke="#E2E8F0" stroke-dasharray="4 4"/>
+  <rect x="44" y="128" width="28" height="62" rx="4" fill="#BAE6FD"/>
+  <rect x="96" y="106" width="28" height="84" rx="4" fill="#7DD3FC"/>
+  <rect x="148" y="114" width="28" height="76" rx="4" fill="#BAE6FD"/>
+  <rect x="200" y="84" width="28" height="106" rx="4" fill="#38BDF8"/>
+  <rect x="252" y="92" width="28" height="98" rx="4" fill="#7DD3FC"/>
+  <rect x="304" y="66" width="28" height="124" rx="4" fill="#0EA5E9"/>
+  <rect x="356" y="74" width="28" height="116" rx="4" fill="#38BDF8"/>
+  <rect x="408" y="46" width="28" height="144" rx="4" fill="#0EA5E9"/>
+  <rect x="460" y="34" width="28" height="156" rx="4" fill="#0F172A"/>
+  <path d="M58 120L110 96L162 104L214 76L266 84L318 58L370 66L422 40L474 28" stroke="#0369A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="318" cy="58" r="4.5" fill="#FFFFFF" stroke="#0369A1" stroke-width="2.5"/>
+  <circle cx="422" cy="40" r="4.5" fill="#FFFFFF" stroke="#0369A1" stroke-width="2.5"/>
+  <circle cx="474" cy="28" r="5" fill="#0EA5E9" stroke="#0F172A" stroke-width="2.5"/>
+</svg>
