@@ -16,7 +16,7 @@
 
       "hero.status": "Open to Work & Freelance · Giza, Egypt",
       "hero.name": "Mahmoud Mamdouh Hassan",
-      "hero.headline": "Data Analyst | Software Engineering Student (AASTMT)",
+      "hero.headline": "Data Analysis | Software Engineering",
       "hero.summary":
         "Turning raw operational datasets into decision-ready KPIs, interactive BI dashboards, and reliable software & ML-assisted workflows.",
       "hero.ctaProjects": "Explore Projects",
@@ -33,7 +33,7 @@
       "about.eyebrow": "About & Services",
       "about.title": "From Raw Data to Measurable Business Decisions",
       "about.subtitle":
-        "Software Engineering student at the Arab Academy for Science, Technology & Maritime Transport (AASTMT) combining analytical rigor with systems engineering.",
+        "Combining analytical rigor in Data Analysis and Business Intelligence with strong Software Engineering fundamentals in Giza, Egypt.",
       "about.profileTitle": "Analytical Engineering Approach",
       "about.profileBody1":
         "I bridge data analysis and software engineering—cleaning messy datasets, modeling relational schemas, and building automated pipelines that turn operational numbers into clear KPIs and interactive dashboards.",
@@ -116,7 +116,7 @@
         "Reach out directly for Data Analysis, Business Intelligence, or Software Engineering opportunities.",
       "contact.directTitle": "Direct Channels",
       "contact.directDesc":
-        "Based in Giza, Egypt (AASTMT). Available for remote and on-site collaboration.",
+        "Based in Giza, Egypt. Available for remote and on-site collaboration.",
       "contact.phoneLabel": "Phone",
       "contact.callBtn": "Call Now",
       "contact.emailLabel": "Email",
@@ -147,7 +147,7 @@
       "drawer.outcome": "Verified Outcome",
 
       "footer.copy":
-        "© 2026 Mahmoud Mamdouh Hassan · Data Analyst & Software Engineering Student (AASTMT)",
+        "© 2026 Mahmoud Mamdouh Hassan · Data Analysis & Software Engineering",
 
       "msg.copied": "Email copied to clipboard: melsalky@gmail.com",
       "msg.copyFallback": "Email: melsalky@gmail.com",
@@ -170,7 +170,7 @@
 
       "hero.status": "متاح للعمل الحر والوظائف · الجيزة، مصر",
       "hero.name": "محمود ممدوح حسن",
-      "hero.headline": "محلل بيانات | طالب هندسة برمجيات (AASTMT)",
+      "hero.headline": "تحليل البيانات | هندسة البرمجيات",
       "hero.summary":
         "تحويل البيانات التشغيلية الخام إلى مؤشرات أداء دقيقة، ولوحات تحكم تفاعلية، وتدفقات عمل برمجية مدعومة بتعلم الآلة.",
       "hero.ctaProjects": "استعرض المشاريع",
@@ -187,7 +187,7 @@
       "about.eyebrow": "نبذة والخدمات",
       "about.title": "من البيانات الخام إلى قرارات أعمال قابلة للقياس",
       "about.subtitle":
-        "طالب هندسة برمجيات بالأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري (AASTMT) أجمع بين الدقة التحليلية وهندسة النظم.",
+        "الجمع بين الدقة التحليلية في تحليل البيانات وذكاء الأعمال وأسس هندسة البرمجيات المتينة في الجيزة، مصر.",
       "about.profileTitle": "منهجية الهندسة التحليلية",
       "about.profileBody1":
         "أربط بين تحليل البيانات وهندسة البرمجيات عبر تنظيف البيانات، وتصميم قواعد البيانات العلائقية، وبناء مسارات مؤتمتة تحول الأرقام التشغيلية إلى مؤشرات أداء واضحة ولوحات تحكم تفاعلية.",
@@ -270,7 +270,7 @@
         "تواصل مباشرة لفرص تحليل البيانات أو ذكاء الأعمال أو هندسة البرمجيات.",
       "contact.directTitle": "قنوات التواصل المباشر",
       "contact.directDesc":
-        "مقيم في الجيزة، مصر (AASTMT). متاح للتعاون عن بُعد وفي مقر العمل.",
+        "مقيم في الجيزة، مصر. متاح للتعاون عن بُعد وفي مقر العمل.",
       "contact.phoneLabel": "الهاتف",
       "contact.callBtn": "اتصل الآن",
       "contact.emailLabel": "البريد الإلكتروني",
@@ -301,7 +301,7 @@
       "drawer.outcome": "النتيجة الموثقة",
 
       "footer.copy":
-        "© 2026 محمود ممدوح حسن · محلل بيانات وطالب هندسة برمجيات (AASTMT)",
+        "© 2026 محمود ممدوح حسن · تحليل البيانات وهندسة البرمجيات",
 
       "msg.copied": "تم نسخ البريد الإلكتروني: melsalky@gmail.com",
       "msg.copyFallback": "البريد الإلكتروني: melsalky@gmail.com",

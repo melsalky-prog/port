@@ -1,6 +1,6 @@
 # Mahmoud Mamdouh Hassan — Portfolio
 
-Production-ready, bilingual (English / Arabic RTL) portfolio web application for **Mahmoud Mamdouh Hassan** (Data Analyst | Software Engineering Student at AASTMT, Giza, Egypt).
+Production-ready, bilingual (English / Arabic RTL) portfolio web application for **Mahmoud Mamdouh Hassan** (Data Analysis | Software Engineering, Giza, Egypt).
 
 ## Project Structure
 
